@@ -1,0 +1,191 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    grid-template-rows: 240px 1fr;
+    grid-template-areas:
+        "sidebar hero"
+        "sidebar content";
+    font-family: Arial, sans-serif;
+}
+
+.top-nav {
+    grid-area: header;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 0 24px;
+    background: #222;
+}
+
+.top-nav a {
+    color: white;
+    text-decoration: none;
+}
+
+.top-nav a:hover {
+    text-decoration: underline;
+}
+
+.hero {
+    grid-area: hero;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    width: 100%;
+    min-height: 240px;
+}
+
+.hero-image {
+    display: grid;
+    place-items: center;
+    min-width: 0;
+    overflow: hidden;
+    background: #ddd;
+    border-right: 1px solid #303030;
+}
+
+.hero-image:last-child {
+    border-right: 0;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.side-nav {
+    grid-area: sidebar;
+    padding: 20px;
+    border-right: 1px solid #303030;
+    background: #4a4a4a;
+    color: #f2eee8;
+}
+
+.filter {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.filter h2 {
+    margin: 0 0 8px;
+    color: #f2eee8;
+}
+
+.filter label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #f2eee8;
+    cursor: pointer;
+}
+
+.filter input {
+    width: 16px;
+    height: 16px;
+}
+
+.filter button {
+    margin-top: 8px;
+    padding: 8px 12px;
+    color: #f2eee8;
+    background: #333;
+    border: 1px solid #303030;
+    cursor: pointer;
+}
+
+.content {
+    grid-area: content;
+    padding: 24px;
+    background: #6e3f49;
+    color: #f2eee8;
+}
+
+.content h1 {
+    text-align: center;
+}
+
+.numbered-list {
+    width: min(800px, 100%);
+    margin: 32px auto 0;
+    padding: 0;
+    list-style: none;
+}
+
+.numbered-list li {
+    position: relative;
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    align-items: end;
+    gap: 24px;
+    margin-bottom: 24px;
+    padding: 16px;
+    background: #512832;
+    border-radius: 8px;
+}
+
+/* Added to hide filtered items so it won't display anything marked as hidden */
+
+.numbered-list li[hidden] {
+    display: none !important;
+}
+
+.animal-type {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+}
+
+.image-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.top-label {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    width: 180px;
+    margin-bottom: 8px;
+}
+
+.item-number {
+    display: block;
+    font-size: 2rem;
+    font-weight: bold;
+    line-height: 1;
+}
+
+.animal-name {
+    font-size: 1rem;
+    white-space: nowrap;
+    text-decoration: underline;
+}
+
+.scientific-name {
+    font-size: 0.85rem;
+}
+
+.square-image {
+    width: 180px;
+    height: 180px;
+    display: block;
+    object-fit: cover;
+    background: #ddd;
+    border: 1px solid #303030;
+}
+
+.numbered-list p {
+    margin: 0 0 80px;
+    line-height: 1.5;
+}

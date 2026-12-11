@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Final Project</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <section class="hero" aria-label="New England state flags">
+        <div class="hero-image">
+            <img src="images-finalproject/finalproject-ct.png" alt="Connecticut state flag">
+        </div>
+        <div class="hero-image">
+            <img src="images-finalproject/finalproject-ri.png" alt="Rhode Island state flag">
+        </div>
+        <div class="hero-image">
+            <img src="images-finalproject/finalproject-ma.jpg" alt="Massachusetts state flag">
+        </div>
+        <div class="hero-image">
+            <img src="images-finalproject/finalproject-vt.jpg" alt="Vermont state flag">
+        </div>
+        <div class="hero-image">
+            <img src="images-finalproject/finalproject-nh.png" alt="New Hampshire state flag">
+        </div>
+        <div class="hero-image">
+            <img src="images-finalproject/finalproject-me.jpg" alt="Maine state flag">
+        </div>
+    </section>
+
+    <aside class="side-nav" aria-label="Animal filters">
+        <form class="filter" id="animal-filter">
+            <h2>Filter</h2>
+
+            <label>
+                <input type="checkbox" name="category" value="mammal">
+                Mammals
+            </label>
+            <label>
+                <input type="checkbox" name="category" value="bird">
+                Birds
+            </label>
+            <label>
+                <input type="checkbox" name="category" value="reptile">
+                Reptiles
+            </label>
+            <label>
+                <input type="checkbox" name="category" value="amphibian">
+                Amphibians
+            </label>
+            <label>
+                <input type="checkbox" name="category" value="fish">
+                Fish
+            </label>
+            <label>
+                <input type="checkbox" name="category" value="invertebrate">
+                Invertebrates
+            </label>
+            <label>
+                <input type="checkbox" name="show-all" value="all" checked>
+                Show All
+            </label>
+
+            <button type="reset">Clear Filters</button>
+        </form>
+    </aside>
+
+    <main class="content">
+        <h1>New England Animals</h1>
+        <ol class="numbered-list" aria-label="Numbered image and text entries"></ol>
+    </main>
+</body>
+</html>
